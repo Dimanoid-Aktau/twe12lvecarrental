@@ -2,9 +2,11 @@
 
 /* ---------- НАСТРОЙКИ (заменить на реальные) ---------- */
 const CFG = {
-  phone: '+77000000000',
-  whatsapp: '77000000000',
-  instagram: 'https://instagram.com/',
+  phone: '+77775211212',
+  phoneText: '+7 777 521-12-12',
+  whatsapp: '77775211212',           // тот же номер
+  instagram: 'https://www.instagram.com/twe12lvecarrental',
+  instagramText: '@twe12lvecarrental',
   currency: '₸'
 };
 
@@ -76,10 +78,10 @@ ru:{
  'r1t':'Текст реального отзыва клиента — заменить. Укажите модель и срок аренды.','r1n':'Имя клиента','r1m':'Toyota Camry 70 · 4 суток',
  'r2t':'Текст реального отзыва клиента — заменить. Укажите модель и срок аренды.','r2n':'Имя клиента','r2m':'Hyundai Elantra · 7 суток',
  'r3t':'Текст реального отзыва клиента — заменить. Укажите модель и срок аренды.','r3n':'Имя клиента','r3m':'Hyundai i20 · 3 суток',
- 'a1':'Компания','a2':'БИН / ИИН','a3':'Адрес офиса','a4':'Помощь на дороге','a1v':'ТОО «Название»','a2v':'000000000000','a3v':'г. Актау, мкр. 00, зд. 00','a4v':'Круглосуточно, +7 700 000-00-00',
+ 'a1':'Компания','a2':'Телефон и WhatsApp','a3':'Адрес офиса','a4':'Время работы','a1v':'Twelve12 Rental Car','a2v':'+7 777 521-12-12','a3v':'г. Актау, 11 микрорайон, дом 51','a4v':'Ежедневно с 09:00 до 21:00',
  'book.eyebrow':'Бронирование','book.h':'Проверить доступность',
  'book.sub':'Для первичного запроса достаточно дат и категории автомобиля. Менеджер проверит автомобиль, рассчитает итоговую сумму и только затем подтвердит бронирование. Отправленная форма не является подтверждённой бронью.',
- 'c.phone':'Телефон','c.mail':'Почта','c.addr':'Адрес','c.addrv':'г. Актау, мкр. 00, зд. 00','c.hours':'Время работы','c.hoursv':'Ежедневно 09:00 — 21:00, выдача по договорённости — круглосуточно',
+ 'c.phone':'Телефон и WhatsApp','c.ig':'Instagram','c.addr':'Адрес','c.addrv':'г. Актау, 11 микрорайон, дом 51','c.hours':'Время работы','c.hoursv':'Ежедневно с 09:00 до 21:00',
  'ftr.about':'Аренда автомобилей в Актау. Собственный автопарк, прозрачный договор, фиксация состояния актом при передаче и возврате.',
  'ftr.menu':'Разделы','ftr.docs':'Документы','ftr.contract':'Договор аренды','ftr.act':'Акт приёма-передачи','ftr.privacy':'Политика конфиденциальности',
  'ftr.rights':'© 2026. Все права защищены. Цены на сайте не являются публичной офертой.',
@@ -133,10 +135,10 @@ kk:{
  'r1t':'Клиенттің нақты пікірінің мәтіні — ауыстырыңыз. Үлгі мен жалдау мерзімін көрсетіңіз.','r1n':'Клиент аты','r1m':'Toyota Camry 70 · 4 тәулік',
  'r2t':'Клиенттің нақты пікірінің мәтіні — ауыстырыңыз. Үлгі мен жалдау мерзімін көрсетіңіз.','r2n':'Клиент аты','r2m':'Hyundai Elantra · 7 тәулік',
  'r3t':'Клиенттің нақты пікірінің мәтіні — ауыстырыңыз. Үлгі мен жалдау мерзімін көрсетіңіз.','r3n':'Клиент аты','r3m':'Hyundai i20 · 3 тәулік',
- 'a1':'Компания','a2':'БСН / ЖСН','a3':'Кеңсе мекенжайы','a4':'Жолдағы көмек','a1v':'«Атауы» ЖШС','a2v':'000000000000','a3v':'Ақтау қ., 00 ш.а., 00 ғим.','a4v':'Тәулік бойы, +7 700 000-00-00',
+ 'a1':'Компания','a2':'Телефон және WhatsApp','a3':'Кеңсе мекенжайы','a4':'Жұмыс уақыты','a1v':'Twelve12 Rental Car','a2v':'+7 777 521-12-12','a3v':'Ақтау қ., 11 шағын аудан, 51 үй','a4v':'Күн сайын 09:00-ден 21:00-ге дейін',
  'book.eyebrow':'Брондау','book.h':'Қолжетімділікті тексеру',
  'book.sub':'Алғашқы сұраным үшін күндер мен көлік санаты жеткілікті. Менеджер көлікті тексеріп, түпкілікті соманы есептейді және содан кейін ғана брондауды растайды. Жіберілген форма расталған бронь емес.',
- 'c.phone':'Телефон','c.mail':'Пошта','c.addr':'Мекенжай','c.addrv':'Ақтау қ., 00 ш.а., 00 ғим.','c.hours':'Жұмыс уақыты','c.hoursv':'Күн сайын 09:00 — 21:00, келісім бойынша беру — тәулік бойы',
+ 'c.phone':'Телефон және WhatsApp','c.ig':'Instagram','c.addr':'Мекенжай','c.addrv':'Ақтау қ., 11 шағын аудан, 51 үй','c.hours':'Жұмыс уақыты','c.hoursv':'Күн сайын 09:00-ден 21:00-ге дейін',
  'ftr.about':'Ақтауда көлік жалдау. Меншікті автопарк, ашық шарт, тапсыру мен қайтару кезінде актімен тіркеу.',
  'ftr.menu':'Бөлімдер','ftr.docs':'Құжаттар','ftr.contract':'Жалдау шарты','ftr.act':'Қабылдау-тапсыру актісі','ftr.privacy':'Құпиялылық саясаты',
  'ftr.rights':'© 2026. Барлық құқықтар қорғалған. Сайттағы бағалар жария оферта болып табылмайды.',
@@ -190,10 +192,10 @@ en:{
  'r1t':'Text of a real customer review — replace this. Mention the model and the rental period.','r1n':'Customer name','r1m':'Toyota Camry 70 · 4 days',
  'r2t':'Text of a real customer review — replace this. Mention the model and the rental period.','r2n':'Customer name','r2m':'Hyundai Elantra · 7 days',
  'r3t':'Text of a real customer review — replace this. Mention the model and the rental period.','r3n':'Customer name','r3m':'Hyundai i20 · 3 days',
- 'a1':'Company','a2':'BIN / IIN','a3':'Office address','a4':'Roadside assistance','a1v':'“Name” LLP','a2v':'000000000000','a3v':'Aktau, mcr. 00, bld. 00','a4v':'24/7, +7 700 000-00-00',
+ 'a1':'Company','a2':'Phone and WhatsApp','a3':'Office address','a4':'Opening hours','a1v':'Twelve12 Rental Car','a2v':'+7 777 521-12-12','a3v':'Aktau, 11th microdistrict, bld. 51','a4v':'Daily 09:00 — 21:00',
  'book.eyebrow':'Booking','book.h':'Check availability',
  'book.sub':'For a first request your dates and a car category are enough. A manager checks the car, calculates the final amount and only then confirms the booking. A submitted form is not a confirmed reservation.',
- 'c.phone':'Phone','c.mail':'Email','c.addr':'Address','c.addrv':'Aktau, mcr. 00, bld. 00','c.hours':'Opening hours','c.hoursv':'Daily 09:00 — 21:00, handover by arrangement 24/7',
+ 'c.phone':'Phone and WhatsApp','c.ig':'Instagram','c.addr':'Address','c.addrv':'Aktau, 11th microdistrict, bld. 51','c.hours':'Opening hours','c.hoursv':'Daily 09:00 — 21:00',
  'ftr.about':'Car rental in Aktau. Our own fleet, a transparent contract, condition recorded in a report at handover and return.',
  'ftr.menu':'Sections','ftr.docs':'Documents','ftr.contract':'Rental contract','ftr.act':'Handover report','ftr.privacy':'Privacy policy',
  'ftr.rights':'© 2026. All rights reserved. Prices on this site are not a public offer.',
@@ -422,9 +424,16 @@ $('#search').addEventListener('submit', e => {
 });
 
 /* контакты из CFG */
-document.querySelectorAll('a[href^="tel:"]').forEach(a => a.href = 'tel:' + CFG.phone);
+document.querySelectorAll('a[href^="tel:"]').forEach(a => {
+  a.href = 'tel:' + CFG.phone;
+  a.textContent = CFG.phoneText;
+});
 ['#wa-top','#wa-fab'].forEach(s => $(s).href = 'https://wa.me/' + CFG.whatsapp);
-$('#ig-top').href = CFG.instagram;
+$('#ig-top').href = CFG.instagram;                 // иконка в шапке, текст не трогаем
+document.querySelectorAll('[data-ig]').forEach(a => {
+  a.href = CFG.instagram;
+  a.textContent = CFG.instagramText;
+});
 
 /* даты по умолчанию: завтра 10:00 → +3 суток */
 (function initDates(){
