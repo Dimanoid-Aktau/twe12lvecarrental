@@ -234,18 +234,27 @@ img + .ph{display:none}
      а текст прижат к верху и по центру, иначе ложится на машину */
   .hero{align-items:flex-start;padding:calc(var(--hdrh) + 16px) 0 40px}
   .hero-in{width:100%;text-align:center}
-  h1{font-size:clamp(32px,10.6vw,44px)}
-  .kicker{font-size:13px;margin-bottom:8px}
-  /* крыша машины доходит до 33% экрана: крупный заголовок и абзац вместе
-     туда не помещаются. Абзац скрыт, тот же смысл есть у формы брони */
-  .lead{display:none}
+  /* затемнение сверху: высота экрана у телефонов разная, и на коротких
+     текст неизбежно доходит до крыши машины. Так он всегда на тёмном */
+  .hero-sh{background:
+    linear-gradient(180deg,rgba(8,9,11,.9) 0%,rgba(8,9,11,.62) 30%,transparent 52%),
+    linear-gradient(0deg,var(--bg) 2%,transparent 45%)}
+  /* крыша машины доходит до 33% экрана, выше неё надо уместить
+     надзаголовок, заголовок в две строки и абзац в четыре */
+  h1{font-size:clamp(30px,8.6vw,38px)}
+  .kicker{font-size:12px;margin-bottom:6px}
+  .lead{margin:10px auto 0;font-size:14px;line-height:1.4}
   /* вровень с иконкой чата: та же высота и тот же отступ снизу,
      24px низ .fab + 48px стрелка вверх + 10px зазор */
   .hero-cta{display:inline-flex;position:absolute;left:50%;z-index:2;
-    height:48px;bottom:calc(24px + 48px + 10px);transform:translateX(-50%)}
+    height:48px;bottom:calc(24px + 48px + 10px);transform:translateX(-50%);white-space:nowrap}
   .hero-bottom{position:static;transform:none;max-width:none;width:100%;
     padding:34px 20px 0;scroll-margin-top:var(--hdrh)}
   .cars,.grid3,.steps,.fcols,.about,.row,.search,.two{grid-template-columns:1fr}
   .m-gal{grid-template-columns:1fr 1fr}
   .hdr{padding:10px 14px}
+}
+/* на самых узких экранах кнопка вплотную подходила к иконке чата */
+@media(max-width:360px){
+  .hero-cta{padding:14px 14px;font-size:13px}
 }
