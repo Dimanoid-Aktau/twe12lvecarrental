@@ -79,8 +79,8 @@ input[readonly]{color:var(--mut)}
 
 /* sections */
 .sec{padding:96px 0}
-.sec.alt{background:var(--bg2) url(carbon.jpg) center/cover}
-/* carbon.jpg уже слит с --bg2 на 50%: прозрачность запечена в файл,
+.sec.alt{background:var(--bg2) url(carbon.jpg?v=3) center/cover}
+/* carbon.jpg уже слит с --bg2 на 20%: прозрачность запечена в файл,
    поэтому не нужен ни псевдоэлемент, ни возня с z-index.
    Менять --bg2 -> пересобрать картинку, команда в README. */
 .two{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:start}
