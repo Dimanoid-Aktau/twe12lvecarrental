@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Аренда авто в Актау — прокат автомобилей</title>
+<meta name="description" content="Аренда автомобилей в Актау: выберите машину и даты, проверьте полную стоимость и отправьте запрос на бронирование.">
+<link rel="icon" href="LOGO.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20">
+</head>
+<body>
+
+<header class="hdr">
+  <a class="logo" href="#top"><img src="LOGO.svg" alt="Logo"></a>
+  <nav class="nav">
+    <a href="#fleet" data-t="nav.fleet"></a>
+    <a href="#terms" data-t="nav.terms"></a>
+    <a href="#deposit" data-t="nav.deposit"></a>
+    <a href="#delivery" data-t="nav.delivery"></a>
+    <a href="#reviews" data-t="nav.reviews"></a>
+    <a href="#book" data-t="nav.contacts"></a>
+  </nav>
+  <div class="hdr-r">
+    <div class="lang" id="lang">
+      <button data-lang="kk">KZ</button><button data-lang="ru">RU</button><button data-lang="en">EN</button>
+    </div>
+    <a class="tel" href="tel:+77000000000">+7 700 000-00-00</a>
+    <a class="ic" id="wa-top" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.8 14.2c-.2.7-1.2 1.3-2 1.4-.5.1-1.2.1-3.6-.8-3-1.3-5-4.4-5.1-4.6-.2-.2-1.3-1.7-1.3-3.2S6.6 7 6.9 6.7c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.3-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.8-.1 1.6z"/></svg></a>
+    <a class="ic" id="ig-top" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1018.7 12 6.7 6.7 0 0012 5.3zm0 11A4.3 4.3 0 1116.3 12 4.3 4.3 0 0112 16.3zM18.9 5a1.6 1.6 0 11-1.6-1.6A1.6 1.6 0 0118.9 5z"/></svg></a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. HERO -->
+<section class="hero">
+  <video class="hero-v" autoplay muted loop playsinline preload="metadata" poster="42fcf23afbf6a4b217b95a62e80eae79.jpg">
+    <source src="HERO-loop.mp4" type="video/mp4">
+  </video>
+  <div class="hero-sh"></div>
+  <div class="hero-side" data-t="hero.side"></div>
+
+  <div class="hero-in">
+    <p class="kicker" data-t="hero.kicker"></p>
+    <h1><span data-t="hero.h1a"></span><em data-t="hero.h1b"></em></h1>
+    <p class="lead" data-t="hero.lead"></p>
+  </div>
+
+  <div class="hero-bottom">
+    <form class="search" id="search">
+      <label><span data-t="f.city"></span><input type="text" id="s-city" readonly></label>
+      <label><span data-t="f.from"></span><input type="datetime-local" id="s-from" required></label>
+      <label><span data-t="f.to"></span><input type="datetime-local" id="s-to" required></label>
+      <label><span data-t="f.class"></span><select id="s-class"></select></label>
+      <button class="btn" type="submit" data-t="f.pick"></button>
+    </form>
+    <p class="note" data-t="hero.note"></p>
+  </div>
+</section>
+
+<!-- 2. КАТАЛОГ -->
+<section class="sec" id="fleet">
+  <div class="wrap">
+    <p class="eyebrow" data-t="fleet.eyebrow"></p>
+    <h2 data-t="fleet.h"></h2>
+    <div class="chips" id="chips"></div>
+    <div class="cars" id="cars"></div>
+    <p class="note" data-t="fleet.note"></p>
+  </div>
+</section>
+
+<!-- 4. УСЛОВИЯ -->
+<section class="sec alt" id="terms">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow" data-t="terms.eyebrow"></p>
+      <h2 data-t="terms.h"></h2>
+      <p class="muted" data-t="terms.sub"></p>
+      <a class="btn ghost" href="docs/contract.pdf" target="_blank" rel="noopener" data-t="terms.doc"></a>
+    </div>
+    <ul class="list" id="terms-list"></ul>
+  </div>
+</section>
+
+<!-- 5. ДЕПОЗИТ / СТРАХОВКА -->
+<section class="sec" id="deposit">
+  <div class="wrap">
+    <p class="eyebrow" data-t="dep.eyebrow"></p>
+    <h2 data-t="dep.h"></h2>
+    <div class="grid3" id="dep-grid"></div>
+    <p class="note" data-t="dep.note"></p>
+  </div>
+</section>
+
+<!-- 6. ПОЛУЧЕНИЕ / ВОЗВРАТ / ДОСТАВКА -->
+<section class="sec alt" id="delivery">
+  <div class="wrap">
+    <p class="eyebrow" data-t="del.eyebrow"></p>
+    <h2 data-t="del.h"></h2>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<!-- 7. ОТЗЫВЫ + О КОМПАНИИ -->
+<section class="sec" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow" data-t="rev.eyebrow"></p>
+    <h2 data-t="rev.h"></h2>
+    <!-- ЗАМЕНИТЬ на реальные отзывы клиентов -->
+    <div class="grid3" id="rev-grid"></div>
+    <div class="about" id="about"></div>
+  </div>
+</section>
+
+<!-- 8. ФОРМА + КОНТАКТЫ -->
+<section class="sec alt" id="book">
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow" data-t="book.eyebrow"></p>
+      <h2 data-t="book.h"></h2>
+      <p class="muted" data-t="book.sub"></p>
+      <ul class="contacts">
+        <li><b data-t="c.phone"></b><a href="tel:+77000000000">+7 700 000-00-00</a></li>
+        <li><b data-t="c.mail"></b><a href="mailto:info@example.kz">info@example.kz</a></li>
+        <li><b data-t="c.addr"></b><span data-t="c.addrv"></span></li>
+        <li><b data-t="c.hours"></b><span data-t="c.hoursv"></span></li>
+      </ul>
+    </div>
+
+    <form class="bform" id="bform" novalidate>
+      <div class="row">
+        <label><span data-t="f.name"></span><input id="b-name" required autocomplete="name"></label>
+        <label><span data-t="f.phone"></span><input id="b-phone" type="tel" required autocomplete="tel" placeholder="+7 ___ ___-__-__"></label>
+      </div>
+      <div class="row">
+        <label><span data-t="f.from"></span><input id="b-from" type="datetime-local" required></label>
+        <label><span data-t="f.to"></span><input id="b-to" type="datetime-local" required></label>
+      </div>
+      <div class="row">
+        <label><span data-t="f.car"></span><select id="b-car"></select></label>
+        <label><span data-t="f.place"></span><select id="b-place"></select></label>
+      </div>
+      <div class="row">
+        <label><span data-t="f.age"></span><input id="b-age" type="number" min="18" max="80" inputmode="numeric"></label>
+        <label><span data-t="f.exp"></span><input id="b-exp" type="number" min="0" max="60" inputmode="numeric"></label>
+      </div>
+      <label><span data-t="f.comment"></span><textarea id="b-comment" rows="3"></textarea></label>
+      <div class="calc" id="calc" hidden></div>
+      <p class="err" id="b-err" hidden></p>
+      <button class="btn wide" type="submit" data-t="f.check"></button>
+      <p class="fine" data-t="f.fine"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="ftr">
+  <div class="wrap fcols">
+    <div>
+      <img class="flogo" src="LOGO.svg" alt="Logo">
+      <p class="muted" data-t="ftr.about"></p>
+    </div>
+    <div>
+      <h4 data-t="ftr.menu"></h4>
+      <a href="#fleet" data-t="nav.fleet"></a>
+      <a href="#terms" data-t="nav.terms"></a>
+      <a href="#deposit" data-t="nav.deposit"></a>
+      <a href="#delivery" data-t="nav.delivery"></a>
+    </div>
+    <div>
+      <h4 data-t="ftr.docs"></h4>
+      <a href="docs/contract.pdf" target="_blank" rel="noopener" data-t="ftr.contract"></a>
+      <a href="docs/act.pdf" target="_blank" rel="noopener" data-t="ftr.act"></a>
+      <a href="docs/privacy.pdf" target="_blank" rel="noopener" data-t="ftr.privacy"></a>
+    </div>
+    <div>
+      <h4 data-t="c.phone"></h4>
+      <a href="tel:+77000000000">+7 700 000-00-00</a>
+      <a href="mailto:info@example.kz">info@example.kz</a>
+      <span class="muted" data-t="c.addrv"></span>
+    </div>
+  </div>
+  <div class="wrap fbot"><span data-t="ftr.rights"></span></div>
+</footer>
+
+<div class="fab">
+  <a class="fab-b wa" id="wa-fab" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15L2 22l5.2-1.4A10 10 0 1012 2zm5.8 14.2c-.2.7-1.2 1.3-2 1.4-.5.1-1.2.1-3.6-.8-3-1.3-5-4.4-5.1-4.6-.2-.2-1.3-1.7-1.3-3.2S6.6 7 6.9 6.7c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.8-1c.2-.2.3-.2.6-.1l2 1c.3.1.4.2.5.3.1.2.1.8-.1 1.6z"/></svg></a>
+  <button class="fab-b up" id="toTop" aria-label="Up"><svg viewBox="0 0 24 24"><path d="M12 4l8 8-1.8 1.8L13 8.6V20h-2V8.6l-5.2 5.2L4 12z"/></svg></button>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-x" data-close aria-label="Close">&times;</button>
+    <div id="modal-in"></div>
+  </div>
+</div>
+
+<script src="app.js?v=20"></script>
+</body>
+</html>
