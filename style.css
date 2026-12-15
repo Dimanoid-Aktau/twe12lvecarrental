@@ -254,6 +254,11 @@ img + .ph{display:none}
   .m-gal{grid-template-columns:1fr 1fr}
   .hdr{padding:10px 14px}
 }
+/* высокие телефоны: над машиной остаётся место, опускаем текст.
+   На коротких (667 px и ниже) его нет, там текст остаётся под шапкой */
+@media(max-width:640px) and (min-height:740px){
+  .hero{padding-top:calc(var(--hdrh) + 6vh)}
+}
 /* на самых узких экранах кнопка вплотную подходила к иконке чата */
 @media(max-width:360px){
   .hero-cta{padding:14px 14px;font-size:13px}
