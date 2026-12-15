@@ -253,6 +253,12 @@ img + .ph{display:none}
   .cars,.grid3,.steps,.fcols,.about,.row,.search,.two{grid-template-columns:1fr}
   .m-gal{grid-template-columns:1fr 1fr}
   .hdr{padding:10px 14px}
+  /* подвал, блок бронирования и реквизиты — по центру экрана */
+  .fcols,.fcols div,.fbot,.about,.about div{text-align:center}
+  .flogo{margin:0 auto}
+  #book .two>div:first-child{text-align:center}
+  /* оранжевая полоска слева спорила бы с центрированным текстом */
+  .contacts li{border-left:0;padding-left:0;text-align:center}
 }
 /* высокие телефоны: над машиной остаётся место, опускаем текст.
    На коротких (667 px и ниже) его нет, там текст остаётся под шапкой */
