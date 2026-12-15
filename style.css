@@ -227,9 +227,11 @@ img + .ph{display:none}
 }
 @media(max-width:640px){
   :root{--hdrh:74px}
-  /* на телефоне форма уезжает в свой блок под героем, чтобы было видно видео */
-  .hero{padding:calc(var(--hdrh) + 24px) 0 160px}
-  .hero-in{width:100%}
+  /* на телефоне форма уезжает в свой блок под героем, чтобы было видно видео,
+     а текст прижат к верху и по центру, иначе ложится на машину */
+  .hero{align-items:flex-start;padding:calc(var(--hdrh) + 26px) 0 40px}
+  .hero-in{width:100%;text-align:center}
+  .lead{margin-inline:auto}
   .hero-cta{display:inline-flex}
   .hero-bottom{position:static;transform:none;max-width:none;width:100%;
     padding:34px 20px 0;scroll-margin-top:var(--hdrh)}
