@@ -218,7 +218,9 @@ img + .ph{display:none}
 }
 @media(max-width:1000px){
   .hero-side{display:none}
-  .two,.cars,.grid3,.steps,.fcols,.about,.m-gal{grid-template-columns:1fr 1fr}
+  .cars,.grid3,.steps,.fcols,.about,.m-gal{grid-template-columns:1fr 1fr}
+  /* в две колонки форме бронирования остаётся ~350 px, поля не влезают */
+  .two{grid-template-columns:1fr;gap:34px}
   .search{grid-template-columns:1fr 1fr}
   .hero-in{padding:0 20px}
   .sec{padding:64px 0}
