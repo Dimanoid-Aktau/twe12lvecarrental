@@ -92,6 +92,8 @@ input[readonly]{color:var(--mut)}
 .car-img{position:relative;aspect-ratio:16/10;background:var(--carbg);display:grid;place-items:center}
 .car-img img{width:100%;height:100%;object-fit:cover}
 .car-img .ph{font:900 15px Inter,sans-serif;letter-spacing:.12em;color:#6e747d;text-transform:uppercase;text-align:center;padding:0 16px}
+/* подпись-заглушка видна, только когда фото нет: onerror удаляет img, и соседство пропадает */
+img + .ph{display:none}
 .badge{position:absolute;top:12px;left:12px;font:700 10px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;
   padding:5px 10px;border-radius:999px;background:rgba(10,11,13,.8);border:1px solid var(--line)}
 .badge.ok{color:#56d07f;border-color:#2b5b3c}

@@ -13,17 +13,17 @@ const CFG = {
    Нет файла — карточка покажет единый серый премиальный фон. */
 const CARS = [
   { id:'camry70',    name:'Toyota Camry 70',   year:2021, cls:'business', color:'white',  seats:5, tr:'auto', fuel:'petrol', eng:'2.5', body:'sedan',
-    price:[25000,23000,21000], deposit:150000, limit:300, over:100, avail:true, feat:['leather','cruise','camera','heat','keyless'] },
+    price:[25000,23000,21000], deposit:150000, limit:300, over:100, avail:true, photos:1, feat:['leather','cruise','camera','heat','keyless'] },
   { id:'avalon',     name:'Toyota Avalon',     year:2019, cls:'premium',  color:'black',  seats:5, tr:'auto', fuel:'petrol', eng:'3.5', body:'sedan',
-    price:[30000,28000,25000], deposit:200000, limit:300, over:120, avail:true, feat:['leather','cruise','camera','heat','vent'] },
+    price:[30000,28000,25000], deposit:200000, limit:300, over:120, avail:true, photos:1, feat:['leather','cruise','camera','heat','vent'] },
   { id:'uniV',       name:'Changan UNI-V',     year:2023, cls:'comfort',  color:'grey',   seats:5, tr:'auto', fuel:'petrol', eng:'1.5T', body:'sedan',
-    price:[17000,16000,15000], deposit:80000,  limit:300, over:80,  avail:true, feat:['camera','heat','keyless','media'] },
+    price:[17000,16000,15000], deposit:80000,  limit:300, over:80,  avail:true, photos:1, feat:['camera','heat','keyless','media'] },
   { id:'elantraNew', name:'Hyundai Elantra',   year:2024, cls:'comfort',  color:'white',  seats:5, tr:'auto', fuel:'petrol', eng:'1.6', body:'sedan',
-    price:[18000,17000,16000], deposit:80000,  limit:300, over:80,  avail:true, feat:['camera','heat','keyless','media'] },
+    price:[18000,17000,16000], deposit:80000,  limit:300, over:80,  avail:true, photos:1, feat:['camera','heat','keyless','media'] },
   { id:'elantra',    name:'Hyundai Elantra',   year:2021, cls:'comfort',  color:'grey',   seats:5, tr:'auto', fuel:'petrol', eng:'2.0', body:'sedan',
-    price:[15000,14000,13000], deposit:70000,  limit:300, over:70,  avail:true, feat:['camera','heat','media'] },
+    price:[15000,14000,13000], deposit:70000,  limit:300, over:70,  avail:true, photos:1, feat:['camera','heat','media'] },
   { id:'i20',        name:'Hyundai i20',       year:2023, cls:'econom',   color:'white',  seats:5, tr:'auto', fuel:'petrol', eng:'1.4', body:'hatch',
-    price:[12000,11000,10000], deposit:50000,  limit:300, over:60,  avail:true, feat:['camera','media'] }
+    price:[12000,11000,10000], deposit:50000,  limit:300, over:60,  avail:true, photos:1, feat:['camera','media'] }
 ];
 
 const PLACES = [ {id:'office',fee:0}, {id:'airport',fee:5000}, {id:'city',fee:3000}, {id:'station',fee:3000} ];
@@ -225,7 +225,9 @@ function apply(){
 /* ---------- РЕНДЕР ---------- */
 /* фото; если файла нет — остаётся единый серый премиальный фон с названием */
 const photo = (car,n) =>
-  `<img src="cars/${car.id}-${n}.jpg" alt="${esc(car.name)}" loading="lazy" onerror="this.remove()"><span class="ph">${esc(car.name)}</span>`;
+  (car.photos >= n
+    ? `<img src="cars/${car.id}-${n}.jpg" alt="${esc(car.name)}" loading="lazy" onerror="this.remove()">`
+    : '') + `<span class="ph">${esc(car.name)}</span>`;
 
 function carCard(car){
   const specs = [car.year, t('body.'+car.body), car.seats+' '+t('car.seats'), t('tr.'+car.tr),
@@ -320,9 +322,9 @@ function openCar(id){
       <h3>${t('m.feat')}</h3>
       <div class="specs" style="margin-top:10px">${[...car.feat,'ac'].map(f => `<span>${t('feat.'+f)}</span>`).join('')}</div>
 
-      <h3 style="margin-top:26px">${t('m.photos')}</h3>
-      <div class="m-gal">${[1,2,3,4].map(n => `<div>${photo(car,n)}</div>`).join('')}</div>
-      <p class="note" style="margin-top:0">${t('m.photoNote')}</p>
+      ${car.photos > 1 ? `<h3 style="margin-top:26px">${t('m.photos')}</h3>
+      <div class="m-gal">${Array.from({length:car.photos},(_,i) => `<div>${photo(car,i+1)}</div>`).join('')}</div>
+      <p class="note" style="margin-top:0">${t('m.photoNote')}</p>` : ''}
 
       <button class="btn wide" data-book="${car.id}" style="margin-top:18px">${t('car.book')}</button>
     </div>`;
