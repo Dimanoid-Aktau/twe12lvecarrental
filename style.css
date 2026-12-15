@@ -241,7 +241,7 @@ img + .ph{display:none}
     linear-gradient(0deg,var(--bg) 2%,transparent 45%)}
   /* крыша машины доходит до 33% экрана, выше неё надо уместить
      надзаголовок, заголовок в две строки и абзац в четыре */
-  h1{font-size:clamp(30px,8.6vw,38px)}
+  h1{font-size:clamp(30px,10vw,42px)}
   .kicker{font-size:12px;margin-bottom:6px}
   .lead{margin:10px auto 0;font-size:14px;line-height:1.4}
   /* вровень с иконкой чата: та же высота и тот же отступ снизу,
