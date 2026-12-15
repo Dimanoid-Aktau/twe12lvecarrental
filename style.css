@@ -38,6 +38,7 @@ h2{font-size:clamp(22px,4vw,46px)}
 .burger span{display:block;width:22px;height:2px;background:#fff;margin:4px 0}
 
 /* hero */
+.hero-wrap{position:relative}
 .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;
   padding:calc(var(--hdrh) + 56px) 0 210px}
 .hero-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.5) saturate(.75) contrast(1.05)}
@@ -63,6 +64,7 @@ h1 em{display:block;font-style:normal;color:var(--or);font-size:.52em;letter-spa
 .btn.ghost{background:none;border:1px solid var(--line);color:var(--txt)}
 .btn.ghost:hover{border-color:var(--or);color:var(--or)}
 .btn.wide{width:100%;padding:16px}
+.hero-cta{display:none}   /* после .btn: иначе display из .btn перебивает */
 
 .search select{min-width:180px}
 .search{display:grid;grid-template-columns:auto 1.1fr 1.1fr 1fr auto;gap:10px;align-items:end;
@@ -223,10 +225,12 @@ img + .ph{display:none}
 }
 @media(max-width:640px){
   :root{--hdrh:74px}
-  /* на телефоне форма возвращается в поток под текстом */
-  .hero{flex-direction:column;justify-content:center;padding-bottom:60px}
-  .hero-in,.hero-bottom{width:100%}
-  .hero-bottom{position:static;transform:none;max-width:none;margin-top:32px}
+  /* на телефоне форма уезжает в свой блок под героем, чтобы было видно видео */
+  .hero{padding:calc(var(--hdrh) + 24px) 0 160px}
+  .hero-in{width:100%}
+  .hero-cta{display:inline-flex}
+  .hero-bottom{position:static;transform:none;max-width:none;width:100%;
+    padding:34px 20px 0;scroll-margin-top:var(--hdrh)}
   .cars,.grid3,.steps,.fcols,.about,.row,.search,.two{grid-template-columns:1fr}
   .m-gal{grid-template-columns:1fr 1fr}
   .hdr{padding:10px 14px}
